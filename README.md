@@ -4,9 +4,9 @@
 
 손님이 보는 부스명·입금 정보와 직원이 사용하는 설정은 같은 서버에 저장됩니다. 아래에서는 시연용 부스의 운영자가 점포명을 바꾸고, 새로고침한 뒤에도 변경이 남는지 확인합니다.
 
-<a href="docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="390" alt="로컬 웹 실행 화면 · 운영자 로그인 후 점포명 변경, 저장, 새로고침"></a>
+<a href="https://cdn.jsdelivr.net/gh/unknownamed/boothlock-server@4bc96c745aae6698a2b2d9459091bfc99b501aba/docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="390" alt="로컬 웹 실행 화면 · 운영자 로그인 후 점포명 변경, 저장, 새로고침"></a>
 
-[시연 영상 재생 · MP4](docs/demo/walkthrough.mp4) · 로컬 웹 실행 화면 · 운영자 로그인 후 점포명 변경, 저장, 새로고침
+[시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/boothlock-server@4bc96c745aae6698a2b2d9459091bfc99b501aba/docs/demo/walkthrough.mp4) · 로컬 웹 실행 화면 · 운영자 로그인 후 점포명 변경, 저장, 새로고침
 
 ## 부스 계좌를 바꾸면 어떤 기록이 남을까요?
 
