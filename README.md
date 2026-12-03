@@ -2,11 +2,11 @@
 
 축제 부스에서 손님이 테이블 QR로 메뉴를 주문하면, 운영자가 주문 상태와 입금을 한 화면에서 확인하는 서비스입니다. 국립창원대 W.C.C. 창업동아리에서 대학 축제처럼 짧게 여는 매장을 위해 만들었습니다.
 
-손님이 보는 부스명·입금 정보와 직원이 사용하는 설정은 같은 서버에 저장됩니다. 아래에서는 시연용 부스의 운영자가 점포명을 바꾸고, 새로고침한 뒤에도 변경이 남는지 확인합니다.
+### 부스 이름을 바꾸면 손님에게 어떻게 보일까요?
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/boothlock-server@4bc96c745aae6698a2b2d9459091bfc99b501aba/docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="390" alt="로컬 웹 실행 화면 · 운영자 로그인 후 점포명 변경, 저장, 새로고침"></a>
+운영자가 설정에서 **축제 시연 부스**를 **달빛 축제 부스**로 바꿉니다. 저장한 뒤 페이지를 새로 열어 이름을 확인하고, 손님 화면에서 행사장 약도와 부스 목록에 같은 이름이 표시되는지 봅니다.
 
-[시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/boothlock-server@4bc96c745aae6698a2b2d9459091bfc99b501aba/docs/demo/walkthrough.mp4) · 로컬 웹 실행 화면 · 운영자 로그인 후 점포명 변경, 저장, 새로고침
+![운영자가 축제 시연 부스를 달빛 축제 부스로 바꾸고 손님이 부스 목록에서 새 이름을 확인하는 화면](docs/demo/walkthrough.gif)
 
 ## 부스 계좌를 바꾸면 어떤 기록이 남을까요?
 

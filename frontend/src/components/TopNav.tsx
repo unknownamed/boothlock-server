@@ -18,7 +18,7 @@ function LiveClock() {
   const ss = String(time.getSeconds()).padStart(2, '0')
   const weekday = WEEKDAY_LABEL[time.getDay()]
   return (
-    <span className="absolute right-8 text-3xl leading-[1.2] font-semibold tracking-[-0.04em] text-neutral-900">
+    <span className="shrink-0 whitespace-nowrap text-sm tabular-nums sm:text-xl lg:text-3xl leading-[1.2] font-semibold tracking-[-0.04em] text-neutral-900">
       ({weekday}) {hh}:{mm}:{ss}
     </span>
   )
@@ -26,20 +26,22 @@ function LiveClock() {
 
 export default function TopNav() {
   return (
-    <nav className="relative flex items-center justify-center gap-24 bg-neutral-50 py-5">
-      {NAV_ITEMS.map((item) => (
-        <NavLink
-          key={item.to}
-          to={item.to}
-          className={({ isActive }) =>
-            `text-2xl leading-[1.2] font-bold tracking-[-0.04em] ${
-              isActive ? 'text-neutral-900' : 'text-neutral-400'
-            }`
-          }
-        >
-          {item.label}
-        </NavLink>
-      ))}
+    <nav className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 bg-neutral-50 px-3 py-1 sm:px-8 sm:py-3">
+      <div className="flex items-center gap-3 sm:gap-10 lg:gap-24">
+        {NAV_ITEMS.map((item) => (
+          <NavLink
+            key={item.to}
+            to={item.to}
+            className={({ isActive }) =>
+              `inline-flex min-h-11 items-center whitespace-nowrap text-base sm:text-xl lg:text-2xl leading-[1.2] font-bold tracking-[-0.04em] ${
+                isActive ? 'text-neutral-900' : 'text-neutral-400'
+              }`
+            }
+          >
+            {item.label}
+          </NavLink>
+        ))}
+      </div>
       <LiveClock />
     </nav>
   )
