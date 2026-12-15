@@ -4,7 +4,7 @@
 
 <img src="docs/demo/customer-order.gif" width="345" alt="테이블 인원 선택, 메뉴 담기, 자릿세가 합산된 장바구니, 접수된 주문 내역">
 
-손님이 테이블 QR로 들어와 인원을 고르고 떡볶이 한 접시를 주문하는 화면입니다. 메뉴 4,000원에 두 명의 자릿세 6,000원이 더해져 총 10,000원이 되고, 주문 내역에는 메뉴와 자릿세가 따로 표시됩니다. [주문 시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/boothlock-server@7ed0ced37b287eda37c555a2546f978d1c5820a1/docs/demo/customer-order.mp4)
+손님이 테이블 QR로 들어와 인원을 고르고 떡볶이·모둠 튀김·콜라를 주문하는 화면입니다. 메뉴 9,500원에 두 명의 자릿세 6,000원이 더해져 총 15,500원이 되고, 주문 내역에는 메뉴와 자릿세가 따로 표시됩니다. [주문 시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/boothlock-server@7ed0ced37b287eda37c555a2546f978d1c5820a1/docs/demo/customer-order.mp4)
 
 <img src="docs/demo/walkthrough.gif" width="345" alt="운영자가 설정에서 점포명을 바꾸고 손님 화면의 부스 목록에서 새 이름을 확인하는 화면">
 
